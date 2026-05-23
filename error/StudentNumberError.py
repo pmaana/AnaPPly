@@ -1,0 +1,2 @@
+class StudentNumberError(Exception):
+    pass
